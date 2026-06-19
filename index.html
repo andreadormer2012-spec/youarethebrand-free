@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>You Are The Brand — Ange Behind The Brand</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #FFF3F3; font-family: 'Poppins', sans-serif; color: #2a1a1b; }
+
+  /* COVER */
+  .cover {
+    min-height: 100vh;
+    background: #FFF3F3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 40px;
+    text-align: center;
+    page-break-after: always;
+  }
+  .ornament { width: 60px; height: 2px; background: #BD7A80; margin: 0 auto 32px; }
+  .cover-tag { font-size: 10px; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: #BD7A80; margin-bottom: 20px; }
+  .cover-title { font-family: 'Playfair Display', serif; font-size: 64px; font-weight: 700; color: #480103; letter-spacing: -0.03em; line-height: 1.04; margin-bottom: 8px; }
+  .cover-title em { font-style: italic; color: #BD7A80; }
+  .cover-sub { font-family: 'Playfair Display', serif; font-size: 18px; font-style: italic; color: rgba(72,1,3,0.55); margin-bottom: 48px; line-height: 1.6; }
+  .cover-divider { width: 1px; height: 40px; background: #BD7A80; margin: 0 auto 40px; opacity: 0.4; }
+  .cover-verse { font-size: 12px; font-weight: 300; color: rgba(72,1,3,0.45); font-style: italic; max-width: 380px; line-height: 1.8; margin-bottom: 40px; }
+  .cover-byline { font-size: 10px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(72,1,3,0.35); }
+
+  /* WELCOME */
+  .welcome {
+    min-height: 100vh;
+    background: #480103;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 60px;
+    page-break-after: always;
+  }
+  .welcome-tag { font-size: 10px; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: #BD7A80; margin-bottom: 20px; }
+  .welcome h2 { font-family: 'Playfair Display', serif; font-size: 40px; font-weight: 700; color: #FFF3F3; letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 32px; }
+  .welcome h2 em { font-style: italic; color: #BD7A80; }
+  .welcome p { font-size: 15px; font-weight: 300; line-height: 1.9; color: rgba(255,243,243,0.82); margin-bottom: 20px; max-width: 560px; }
+  .welcome-note { margin-top: 40px; padding-top: 32px; border-top: 1px solid rgba(189,122,128,0.25); }
+  .welcome-note p { font-family: 'Playfair Display', serif; font-size: 15px; font-style: italic; color: #BD7A80; margin: 0; line-height: 1.7; }
+
+  /* PILLAR PAGES */
+  .pillar {
+    min-height: 100vh;
+    background: #FFF3F3;
+    display: flex;
+    flex-direction: column;
+    page-break-after: always;
+  }
+  .pillar-header { background: #480103; padding: 56px 60px 48px; }
+  .pillar-num { font-size: 10px; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: #BD7A80; margin-bottom: 12px; }
+  .pillar-title { font-family: 'Playfair Display', serif; font-size: 52px; font-weight: 700; color: #FFF3F3; letter-spacing: -0.04em; line-height: 1.04; margin-bottom: 10px; }
+  .pillar-title em { font-style: italic; color: #BD7A80; }
+  .pillar-desc { font-size: 13px; font-weight: 300; color: rgba(255,243,243,0.6); font-style: italic; }
+  .pillar-body { padding: 52px 60px; flex: 1; }
+
+  .truth-card { border-left: 3px solid #BD7A80; padding: 20px 0 20px 24px; margin-bottom: 40px; }
+  .truth-label { font-size: 10px; font-weight: 600; letter-spacing: 0.25em; text-transform: uppercase; color: #BD7A80; margin-bottom: 8px; }
+  .truth-heading { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 700; color: #480103; margin-bottom: 10px; letter-spacing: -0.02em; }
+  .truth-body { font-size: 14px; font-weight: 300; line-height: 1.85; color: #3a2223; margin-bottom: 14px; }
+  .verse-pill { display: inline-block; background: rgba(72,1,3,0.06); padding: 6px 14px; border-radius: 20px; font-size: 11px; font-weight: 500; color: #480103; font-style: italic; }
+
+  .reflect-section { margin-top: 8px; }
+  .reflect-label { font-size: 10px; font-weight: 600; letter-spacing: 0.25em; text-transform: uppercase; color: #BD7A80; margin-bottom: 16px; }
+  .reflect-item { display: flex; gap: 14px; margin-bottom: 20px; align-items: flex-start; }
+  .reflect-num { font-size: 10px; font-weight: 700; color: #BD7A80; min-width: 18px; padding-top: 2px; letter-spacing: 0.1em; }
+  .reflect-text { font-size: 13px; font-weight: 300; color: #3a2223; line-height: 1.75; }
+  .reflect-line { width: 100%; height: 1px; background: rgba(72,1,3,0.1); margin-top: 8px; }
+
+  /* PRAYER */
+  .prayer {
+    min-height: 100vh;
+    background: #480103;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 60px;
+    page-break-after: always;
+  }
+  .prayer-tag { font-size: 10px; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: #BD7A80; margin-bottom: 20px; }
+  .prayer h2 { font-family: 'Playfair Display', serif; font-size: 40px; font-weight: 700; color: #FFF3F3; letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 36px; }
+  .prayer h2 em { font-style: italic; color: #BD7A80; }
+  .prayer-body { font-family: 'Playfair Display', serif; font-size: 15px; font-style: italic; color: rgba(255,243,243,0.85); line-height: 1.95; margin-bottom: 28px; max-width: 560px; }
+  .prayer-body strong { font-style: normal; color: #BD7A80; font-weight: 700; }
+  .prayer-amen { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; color: #FFF3F3; }
+
+  /* DECLARATIONS */
+  .declarations {
+    min-height: 100vh;
+    background: #FFF3F3;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 60px;
+    page-break-after: always;
+  }
+  .decl-tag { font-size: 10px; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: #BD7A80; margin-bottom: 16px; }
+  .declarations h2 { font-family: 'Playfair Display', serif; font-size: 40px; font-weight: 700; color: #480103; letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 8px; }
+  .declarations h2 em { font-style: italic; color: #BD7A80; }
+  .decl-sub { font-size: 13px; font-weight: 300; color: #BD7A80; font-style: italic; margin-bottom: 40px; }
+  .decl-item { padding: 16px 0; border-bottom: 1px solid rgba(72,1,3,0.08); }
+  .decl-box { width: 18px; height: 18px; border: 1.5px solid #BD7A80; border-radius: 2px; flex-shrink: 0; margin-top: 2px; }
+  .decl-text { font-family: 'Playfair Display', serif; font-size: 14px; color: #3a2223; line-height: 1.7; flex: 1; }
+
+  /* CLOSE */
+  .close-page {
+    min-height: 100vh;
+    background: #BD7A80;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 60px;
+    text-align: center;
+  }
+  .close-tag { font-size: 10px; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: rgba(72,1,3,0.6); margin-bottom: 20px; }
+  .close-page h2 { font-family: 'Playfair Display', serif; font-size: 48px; font-weight: 700; color: #480103; letter-spacing: -0.03em; line-height: 1.05; margin-bottom: 16px; }
+  .close-page h2 em { font-style: italic; color: #FFF3F3; }
+  .close-verse { font-size: 12px; font-weight: 300; color: rgba(72,1,3,0.55); font-style: italic; max-width: 380px; margin: 0 auto 40px; line-height: 1.8; }
+  .close-divider { width: 1px; height: 40px; background: rgba(72,1,3,0.3); margin: 0 auto 40px; }
+  .close-cta-box { background: rgba(72,1,3,0.08); border: 1px solid rgba(72,1,3,0.15); border-radius: 4px; padding: 32px 40px; max-width: 480px; width: 100%; margin-bottom: 24px; }
+  .close-cta-label { font-size: 10px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(72,1,3,0.55); margin-bottom: 10px; }
+  .close-cta-title { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; color: #480103; margin-bottom: 8px; }
+  .close-cta-body { font-size: 13px; font-weight: 300; color: rgba(72,1,3,0.7); line-height: 1.6; margin-bottom: 16px; }
+  .close-cta-price { font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 700; color: #480103; margin-bottom: 4px; }
+  .close-cta-url { font-size: 11px; font-weight: 500; color: rgba(72,1,3,0.5); letter-spacing: 0.1em; }
+  .close-mentorship { max-width: 480px; width: 100%; }
+  .close-mentorship p { font-size: 13px; font-weight: 300; color: rgba(72,1,3,0.65); line-height: 1.6; margin-bottom: 8px; font-style: italic; }
+  .close-mentorship a { font-size: 12px; font-weight: 600; color: #480103; letter-spacing: 0.1em; text-transform: uppercase; }
+  .close-byline { margin-top: 48px; font-size: 10px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(72,1,3,0.35); }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1: COVER -->
+<div class="cover">
+  <div class="ornament"></div>
+  <p class="cover-tag">A Faith-Led Brand Activation</p>
+  <h1 class="cover-title">You Are<br><em>The Brand</em></h1>
+  <p class="cover-sub">Identity. Calling. Visibility.<br>Building your brand from the inside out.</p>
+  <div class="cover-divider"></div>
+  <p class="cover-verse">"Before I formed you in the womb I knew you, before you were born I set you apart." — Jeremiah 1:5</p>
+  <p class="cover-byline">Ange Behind The Brand</p>
+</div>
+
+<!-- PAGE 2: WELCOME -->
+<div class="welcome">
+  <p class="welcome-tag">Welcome</p>
+  <h2>Before the logo.<br>Before the content.<br>There was <em>you</em>.</h2>
+  <p>Most people try to build a brand the way the world taught them — pick a niche, choose a colour palette, find your aesthetic. But that is building from the outside in.</p>
+  <p>God builds from the inside out. Your brand was never meant to be a constructed image. It was meant to be a revelation of who He already made you to be.</p>
+  <p>This guide walks you through three foundational pillars: your <strong style="color:#FFF3F3">Identity</strong>, your <strong style="color:#FFF3F3">Calling</strong>, and your <strong style="color:#FFF3F3">Visibility</strong> — in that order, for a reason.</p>
+  <div class="welcome-note">
+    <p>"You are not building a brand. You are uncovering one."</p>
+  </div>
+</div>
+
+<!-- PAGE 3: PILLAR ONE — IDENTITY -->
+<div class="pillar">
+  <div class="pillar-header">
+    <p class="pillar-num">Pillar One</p>
+    <h2 class="pillar-title"><em>Identity</em></h2>
+    <p class="pillar-desc">Who God says you are before what you do</p>
+  </div>
+  <div class="pillar-body">
+    <div class="truth-card">
+      <p class="truth-label">Principle 01</p>
+      <h3 class="truth-heading">You were known before you were formed</h3>
+      <p class="truth-body">Your brand is not something you create — it is something you discover. God knew who you were before you had a business, a following, or a strategy. That identity is the bedrock everything else is built on. When you lead from who He says you are, your brand carries an authority no marketing tactic can manufacture.</p>
+      <span class="verse-pill">Jeremiah 1:5</span>
+    </div>
+    <div class="truth-card">
+      <p class="truth-label">Principle 02</p>
+      <h3 class="truth-heading">You are made — not assembled</h3>
+      <p class="truth-body">The world will tell you to construct a personal brand. God says you are His workmanship. The Greek word is <em>poiema</em> — His masterpiece, His poem. Your brand is not a construction project. It is a revelation. Stop assembling. Start revealing.</p>
+      <span class="verse-pill">Ephesians 2:10</span>
+    </div>
+    <div class="truth-card">
+      <p class="truth-label">Principle 03</p>
+      <h3 class="truth-heading">Renew how you see yourself first</h3>
+      <p class="truth-body">If your self-perception is broken, your brand messaging will be too. What you believe about yourself in private will always show up in your content, your offers, and how you hold yourself in public. The Word must shape your inner narrative before it can shape your brand.</p>
+      <span class="verse-pill">Romans 12:2</span>
+    </div>
+    <div class="reflect-section">
+      <p class="reflect-label">A thought to sit with</p>
+      <div class="reflect-item">
+        <div>
+          <p class="reflect-text">Where have you been building your brand from the wrong foundation — comparison, validation, or performance — instead of from who God says you are?</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 4: PILLAR TWO — CALLING -->
+<div class="pillar">
+  <div class="pillar-header">
+    <p class="pillar-num">Pillar Two</p>
+    <h2 class="pillar-title"><em>Calling</em></h2>
+    <p class="pillar-desc">Defining your message and your people</p>
+  </div>
+  <div class="pillar-body">
+    <div class="truth-card">
+      <p class="truth-label">Principle 01</p>
+      <h3 class="truth-heading">Your calling was prepared — not invented</h3>
+      <p class="truth-body">You did not come up with your purpose in a strategy session. God prepared the work in advance. Your calling is the divine thread running through everything you have lived, survived, and cannot stop thinking about. Your brand exists to carry that thread into the world.</p>
+      <span class="verse-pill">Ephesians 2:10</span>
+    </div>
+    <div class="truth-card">
+      <p class="truth-label">Principle 02</p>
+      <h3 class="truth-heading">What's in your hand is enough</h3>
+      <p class="truth-body">Moses asked God who he was to lead. God did not give him a title — He asked what was already in his hand. Your calling does not start when you have more credentials, more followers, or a better offer. It starts with what you are already holding. Your story. Your gift. Your obedience.</p>
+      <span class="verse-pill">Exodus 4:2</span>
+    </div>
+    <div class="truth-card">
+      <p class="truth-label">Principle 03</p>
+      <h3 class="truth-heading">Clarity is an act of stewardship</h3>
+      <p class="truth-body">Being unclear about what you do and who you serve is not humility — it is a mismanagement of what God gave you. When you get clear on your message, you stop speaking to everyone and start reaching the people God specifically prepared for you.</p>
+      <span class="verse-pill">Habakkuk 2:2</span>
+    </div>
+    <div class="reflect-section">
+      <p class="reflect-label">A thought to sit with</p>
+      <div class="reflect-item">
+        <div>
+          <p class="reflect-text">What is already in your hand — the experience, story, or gift you keep underestimating — that God is asking you to steward right now?</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 5: PILLAR THREE — VISIBILITY -->
+<div class="pillar">
+  <div class="pillar-header">
+    <p class="pillar-num">Pillar Three</p>
+    <h2 class="pillar-title"><em>Visibility</em></h2>
+    <p class="pillar-desc">Showing up as an act of obedience</p>
+  </div>
+  <div class="pillar-body">
+    <div class="truth-card">
+      <p class="truth-label">Principle 01</p>
+      <h3 class="truth-heading">Hiding is not holiness</h3>
+      <p class="truth-body">Many women of faith hide under the language of staying humble or waiting on God — when really it is fear dressed in spiritual clothing. You were not made to be hidden. A lamp is not lit to be put under a bowl. Visibility, when rooted in purpose and not performance, is a form of worship.</p>
+      <span class="verse-pill">Matthew 5:15–16</span>
+    </div>
+    <div class="truth-card">
+      <p class="truth-label">Principle 02</p>
+      <h3 class="truth-heading">Your presence is the message</h3>
+      <p class="truth-body">Before your content. Before your offers. Before your strategy — your presence communicates. The way you hold yourself, the authority you carry, the peace in your voice. These are not soft skills. They are the fruit of a woman who knows who she is. Build from there.</p>
+      <span class="verse-pill">2 Timothy 1:7</span>
+    </div>
+    <div class="truth-card">
+      <p class="truth-label">Principle 03</p>
+      <h3 class="truth-heading">Consistency is a covenant</h3>
+      <p class="truth-body">Showing up consistently is not just a content strategy — it is the practice of stewardship. Every time you show up, you are saying: I trust that what God placed in me is worth the world seeing. Show up. Even imperfectly. Especially imperfectly.</p>
+      <span class="verse-pill">1 Corinthians 4:2</span>
+    </div>
+    <div class="reflect-section">
+      <p class="reflect-label">A thought to sit with</p>
+      <div class="reflect-item">
+        <div>
+          <p class="reflect-text">What has staying hidden cost the people you were meant to reach — and what would change if you showed up this week as an act of obedience instead of performance?</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 6: PRAYER -->
+<div class="prayer">
+  <p class="prayer-tag">A Prayer Over Your Brand</p>
+  <h2>Pray it<br><em>before you build it</em></h2>
+  <p class="prayer-body">
+    Father,<br><br>
+    I come before You not as someone trying to build something impressive — but as someone who wants to build something <strong>obedient</strong>.<br><br>
+    Remind me that I am not the product of my own making. I am Yours. Formed by You. Known by You. Sent by You.<br><br>
+    Where I have been building from fear — <strong>give me faith</strong>.<br>
+    Where I have been building from comparison — <strong>give me clarity</strong>.<br>
+    Where I have been building from performance — <strong>give me purpose</strong>.<br><br>
+    Let my brand be a reflection of Your character — not my curated image.<br>
+    Let my visibility be an act of worship — not a bid for validation.<br><br>
+    <strong>Lord, build what only You can build through me.</strong><br><br>
+    I am the brand You made. And that is enough.
+  </p>
+  <p class="prayer-amen">Amen.</p>
+</div>
+
+<!-- PAGE 7: DECLARATIONS -->
+<div class="declarations">
+  <p class="decl-tag">Daily Declarations</p>
+  <h2>Say it until<br><em>you believe it</em></h2>
+  <p class="decl-sub">Read these aloud. Tick each one as you declare it.</p>
+
+  <div class="decl-item"><p class="decl-text">I am not building a brand. I am revealing the one God already placed inside me.</p></div>
+  <div class="decl-item"><p class="decl-text">My identity is not defined by my following or my results. I am who God says I am.</p></div>
+  <div class="decl-item"><p class="decl-text">My calling was prepared in advance. I stop waiting and start stewarding what I already have.</p></div>
+  <div class="decl-item"><p class="decl-text">Hiding is not humility. I step into visibility as an act of obedience — not performance.</p></div>
+  <div class="decl-item"><p class="decl-text">I carry authority because I know whose I am. I show up without apology.</p></div>
+  <div class="decl-item" style="border-bottom:none"><p class="decl-text">I am the brand God made. And I am ready to be seen.</p></div>
+</div>
+
+<!-- PAGE 8: CLOSE -->
+<div class="close-page">
+  <div class="ornament"></div>
+  <p class="close-tag">You made it through</p>
+  <h2>You were always<br><em>the brand</em></h2>
+  <p class="close-verse">"Being confident of this, that he who began a good work in you will carry it on to completion." — Philippians 1:6</p>
+  <div class="close-divider"></div>
+  <p style="font-family:'Playfair Display',serif;font-size:17px;font-style:italic;color:rgba(72,1,3,0.7);max-width:420px;line-height:1.75;margin-bottom:48px">He started this in you long before you opened this guide. He will finish it. Your job is to stay obedient — and keep building.</p>
+  <p class="close-byline">Ange Behind The Brand</p>
+</div>
+
+</body>
+</html>
